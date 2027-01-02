@@ -1,30 +1,70 @@
-# JT Multi-App
+# Jersey Tea
 
-An iPhone utility suite for Calculator, Notes, Tasks, and Timers.
+**Thoughtfully designed apps. Timeless games. Less friction.**
 
-## Build and test
+Jersey Tea is an independent app and game brand focused on bringing useful everyday tools and enjoyable games to the iPhone. We believe technology should make life a little easier, encourage curiosity and provide moments of genuine enjoyment — without unnecessary complexity.
 
-Open `MultiAppsApp.xcodeproj` in Xcode and select the MultiAppsApp scheme. Configure your signing team and use a simulator or iPhone that meets the project's deployment target.
-Use Product > Test to run the existing unit and UI tests. For an in-place upgrade, use the same bundle identifier and signing team as the installed app; back up important data and do not uninstall the app.
+## Our mission
 
-## Project layout
+Our mission is to create polished, approachable software that respects your time, attention and privacy. Whether you are organizing your day, preparing for a workout or settling in for a game of chess, the experience should feel intuitive, dependable and enjoyable.
 
-- MultiAppsApp/ — application Swift sources, app icon catalog, and privacy manifest.
-- MultiAppsAppTests/ — unit/regression tests, including procedural PCM verification and a check for absence of legacy WAV resources.
-- MultiAppsAppUITests/ — end-to-end navigation and timer/UI checks.
-- MultiAppsApp.xcodeproj/ — app and test targets.
-- CHANGELOG.md — historical release summary.
-- RELEASE_NOTES_v0.9.3.md — timer adjustment touch target correction.
-- RELEASE_NOTES_v0.9.2.md — custom preset management.
-- RELEASE_NOTES_v0.9.1.md — privacy URL integration and remaining submission gates.
-- RELEASE_NOTES_v0.9.0.md — initial release candidate.
-- AppStore/ — App Store metadata, screenshot plan, QA checklist and draft website pages (not bundled into the app).
-- RELEASE_NOTES_v0.4.10.md — timer design refinement.
-- RELEASE_NOTES_v0.4.9.md — main menu layout refinement.
-- RELEASE_NOTES_v0.4.8.md — package cleanup audit and release validation checklist.
+## Our ethos
 
-Notes and tasks use their original JSON UserDefaults keys via LocalDataStore; presets/settings use AppPreferenceKey. No database migration is included. Timer cues are synthesized in memory; optional iOS background completion alerts use a system notification, not bundled audio. The app deliberately uses its dark theme.
+- **Simplicity with purpose.** Every feature and interaction should have a reason to exist. Clear interfaces and thoughtful defaults make it easy to get started.
+- **Privacy by design.** Our current apps are designed for offline use, without accounts, advertising or tracking. Your preferences and saved app data stay on your device, subject to your device's backup settings.
+- **Respect for the user.** We value responsive controls, readable layouts, adjustable feedback and the ability to use our apps at your own pace.
+- **Quality over quantity.** We refine the details — from visual presentation and sound to functionality — rather than adding features simply for the sake of having more.
+- **Familiar experiences, thoughtfully reimagined.** We appreciate classic tools and games and aim to make them feel at home on modern devices.
+- **Continuous improvement.** We welcome constructive feedback and aim to make each release more useful, reliable and enjoyable.
 
-This archive is a source release candidate, not a signed App Store build. Run tests and validate a signed archive on a Mac before shipping.
+## Our apps
 
-**Submission gate:** review and align the existing public privacy policy (https://jersey-tea.github.io/JerseyTea/) with the app, publish and verify a support page, configure its URL in AppBrand (AppTheme.swift), then rebuild and retest before uploading the final App Store version. Do not submit the draft website or use placeholder URLs.
+### JT Multi-App
+
+*Everyday essentials, together in one place.*
+
+JT Multi-App brings four practical utilities into a consistent, easy-to-use experience.
+
+| Utility | Description |
+| --- | --- |
+| **Calculator** | A convenient calculator for everyday arithmetic. |
+| **Notes** | A place to capture thoughts, ideas, reminders and information. |
+| **Tasks** | Organize to-do lists, track completed tasks and set local reminders. |
+| **Timers** | Count Up, Countdown and Round Timer tools for workouts, training, focused work and everyday timing. |
+
+The Round Timer includes configurable work, rest and preparation periods, along with workout presets and the ability to save your own routines.
+
+### JT MultiGames Vol. 1
+
+*Classic strategy, cards and a tactical space challenge.*
+
+Our first game collection brings four distinct games together in a single, cohesive experience. Designed for both casual players and those seeking a challenge, the collection offers offline computer opponents, adjustable difficulty and local two-player play on the same device.
+
+| Game | Description |
+| --- | --- |
+| **Chess** | The timeless game of strategy and foresight. Develop your skills against computer opponents of varying difficulty or challenge another player. |
+| **Checkers** | Classic board-game action with captures, multiple jumps, kings and intuitive move guidance. |
+| **Gin Rummy** | A classic two-player card game of skill and planning. Build sets and runs, reduce deadwood and choose the right moment to knock or declare gin. |
+| **Orbital Strike** | An original space-themed strategic game. Deploy a fleet, scan the battlefield and locate and destroy opposing spacecraft while protecting your own. |
+
+Each game has its own visual identity while sharing the same Jersey Tea design philosophy: clear controls, accessible rules, satisfying feedback and a focus on play.
+
+JT MultiGames Vol. 1 is currently in development. We look forward to sharing more as the collection evolves.
+
+## Looking ahead
+
+Jersey Tea is a growing portfolio. Future apps and game collections will build upon the same principles of simplicity, quality, independence and respect for the people who use them.
+
+We believe the best experiences are those you want to return to — not those designed to demand your attention.
+
+## Learn more
+
+- [Jersey Tea website](https://jersey-tea.github.io/JerseyTea/)
+- [Privacy policy](https://jersey-tea.github.io/JerseyTea/privacy.html)
+- [App and game support](https://jersey-tea.github.io/JerseyTea/support.html)
+
+For questions, suggestions or support, contact [Jersey Tea](mailto:privacy.jerseytea@gmail.com).
+
+---
+
+© 2026–2027 Jersey Tea. All rights reserved.
